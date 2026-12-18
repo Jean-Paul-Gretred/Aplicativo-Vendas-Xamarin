@@ -1,4 +1,4 @@
-# Mobile-Sales-Xamarin
+# Aplicativo de Vendas — Xamarin
 
 Aplicativo mobile de vendas externas desenvolvido com Xamarin.Forms e C#.
 
